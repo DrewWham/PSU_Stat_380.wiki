@@ -1,3 +1,5 @@
+**Fall 2019**
+
 Aug 26 – Syllabus and Class Admin
 
 Aug 28 – Review of data wrangling
@@ -27,7 +29,7 @@ Sept 18 – in class work day
 
 Sept 20 - Tech: Log Reg libs
 
-**Data Project 3 - Mid-term **
+**Data Project 3 - Mid-term**
 
 Sept 23 – Intro: Midterm proj
 
@@ -104,7 +106,7 @@ Nov 27 – Thanksgiving - No class
 
 Nov 29 – Thanksgiving - No class
 
-**Data Project 5 - Final **
+**Data Project 5 - Final**
 
 Dec 2 – Theo: Ensembles
 
