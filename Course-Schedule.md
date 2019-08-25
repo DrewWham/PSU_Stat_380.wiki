@@ -1,5 +1,9 @@
 Aug 26 – Syllabus and Class Admin
+
+
 Aug 28 – Review of data wrangling
+
+
 Aug 30 – Pre-test and Drop-add ends
 
 Data Project 1 
