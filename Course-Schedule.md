@@ -4,7 +4,7 @@ Aug 28 – Review of data wrangling
 
 Aug 30 – Pre-test and Drop-add ends
 
-**Data Project 1 **
+**Data Project 1**
 
 Sept 2 – Labor Day, no class
 
@@ -19,7 +19,7 @@ Sept 11 – Tech: Projects in Github
 
 Sept 13 - in class work day – linear model
 
-**Data Project 2 **
+**Data Project 2**
 
 Sept 16 – Theo: Intro to Log Reg
 
