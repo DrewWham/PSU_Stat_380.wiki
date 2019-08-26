@@ -60,7 +60,7 @@ Oct 18 - in class work day – mid term due
 
 **Data Project 4 Week 1**
 
-Oct 21- Intro to FootBall proj
+Oct 21- Intro to proj 4
 
 Oct 23 - Theo: tree based methods
 
