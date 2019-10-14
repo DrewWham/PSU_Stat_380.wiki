@@ -52,11 +52,11 @@ Oct 9 - Tech: More Penalized Reg
 Oct 11 – in class work day – mid term due
 
 
-Oct 14 – Tech: More Feature Eng
+Oct 14 – Midterm Project wrap-up
 
 Oct 16 – in class work day
 
-Oct 18 - in class work day 
+Oct 18 - Midterm Project wrap-up 
 
 **Data Project 4 Week 1**
 
