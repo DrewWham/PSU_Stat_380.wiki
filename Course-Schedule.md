@@ -74,7 +74,7 @@ Oct 30 – Tech: more xgboost
 
 Nov 1 - in class work day
 
-**Data Project 4 Week 3**
+**Data Project 5 Week 1**
 
 Nov 4 – Theo: unsupervised learning
 
@@ -82,7 +82,7 @@ Nov 6 – Tech: PCA & t-SNE
 
 Nov 8 - in class work day
 
-**Data Project 4 Week 4**
+**Data Project 5 Week 2**
 
 Nov 11 – Theo: unsupervised learning 2
 
@@ -90,7 +90,7 @@ Nov 13 – K-means and number of clusters
 
 Nov 15 - in class work day
 
-**Data Project 4 Week 5**
+**Data Project 6 Week 1**
 
 Nov 18 – Theo: Working with DNNs
 
@@ -98,7 +98,7 @@ Nov 20 – Intro to Final Projects
 
 Nov 22 - in class work day
 
-**Data Project 4 Week 6**
+**Data Project 6 Week 2**
 
 Nov 25 – Thanksgiving - No class
 
@@ -106,7 +106,7 @@ Nov 27 – Thanksgiving - No class
 
 Nov 29 – Thanksgiving - No class
 
-**Data Project 5 - Final**
+**Data Project 6 - Final**
 
 Dec 2 – Theo: Ensembles
 
